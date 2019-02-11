@@ -2,8 +2,24 @@
 ## Physical dimensions
 ![Physical dimensions](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
 
-[[https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png]]
-
-![test image size](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png){:class="img-responsive"}
-![test image size](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png){:height="50%" width="50%"}
 ## Communication protocol
+`#Cvak...
+#Hmmm...
+$DPSD,0000000e,660b,0000,0000,0000,0000,0000,0000,0000,0000,0102
+$HKSD,0,14,36049,256,0,3363,26123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+$DPSD,0000001e,67f7,0000,0001,0000,0000,0000,0000,0000,0000,0102
+$HKSD,1,30,35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,`
+
+
+Power On
+#Cvak…
+
+Initiation complete
+#Hmmm...
+
+SpaceDos Data Payload
+$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset
+
+SpaceDos HouseKeeping
+$HKSD, measurement No. , uptime, filter suppressions, 1-st channel, 
+35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
