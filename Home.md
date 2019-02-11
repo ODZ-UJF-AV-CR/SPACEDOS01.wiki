@@ -5,12 +5,15 @@
 [Large view](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SPACEDOS01/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
 
 ## Electrical interface
+
+![Connector Header](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png)
+
 Signal | Description
 --- | ---
 PC7 |  Universal IO pin
 PC3 |  Universal IO pin
-RX0 |  RS232 Receive 3.3 V
-TX0 |  RS232 Transmit 3.3 V
+RX0 |  RS232 Receive (3.3 V)
+TX0 |  RS232 Transmit (3.3 V)
 GND |  Ground
 3V3 |  Power supply +3.3 V
 5V  |  Internaly connected to +3.3 V
