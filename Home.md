@@ -22,24 +22,26 @@ $HKSD,1,30,35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 ### SpaceDos Data Payload
 `$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset`
 
-Value | Length | Note
---- | --- | ---
-uptime | 4 B | Time from power on
-noise channel | 2 B | thic channel containing noise
-0.1 MeV | 2 B | number of particles with absorbed energy above 0.1 MeV
-... | ... |
-'>=9' MeV | 2 B | Over range particles
-DC offset | 2 B | Offset of ADC
+Value | Length | Type |Note
+--- | --- | --- | ---
+$DPSD | 5 B | Char | Header
+uptime | 4 B | Hex | Time from power on
+noise channel | 2 B | Hex | this channel containing noise
+0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
+... | ... | ... |
+'>=9' MeV | 2 B | Hex | Over range particles
+DC offset | 2 B | Hex | Offset of ADC
 
 ### SpaceDos HouseKeeping
 `$HKSD, measurement No. , uptime, filter suppressions, position of the 1-st channel, 1-st ch., 2-nd ch., 3-rd ch.,...` 
 
-Value | Range | Note
---- | --- | ---
-measurement No. | 0..65535 |
-uptime | 0..4294967295 |
-filter suppressions | 0..65535 | Number of ussage of digital filter for double peak suppression
-position of the 1-st channel | 240..265 |
-1-st ch. | 0..65535 | Number of events in 1-st ch.
-2-nd ch. | 0..65535 | Number of events in 2-nd ch.
+Value | Range | type |Note
+--- | --- | --- | ---
+$HKSD | fix | Char | Header
+measurement No. | 0..65535 | Dec |
+uptime | 0..4294967295 | Dec |
+filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
+position of the 1-st channel | 240..265 | Dec |
+1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
+2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
 ... | ... |
