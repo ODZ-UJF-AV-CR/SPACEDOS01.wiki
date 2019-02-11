@@ -6,7 +6,7 @@
 
 ## Electrical interface
 
-![Connector Header](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png)
+![Connector Header](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png | width=100)
 
 Signal | Description
 --- | ---
@@ -17,7 +17,7 @@ TX0 |  RS232 Transmit (3.3 V)
 RST# | Reset (trough capacitor)
 GND |  Ground
 3V3 |  Power supply +3.3 V
-5V  |  Internaly connected to +3.3 V
+5V  |  Internally connected to +3.3 V
 
 
 
