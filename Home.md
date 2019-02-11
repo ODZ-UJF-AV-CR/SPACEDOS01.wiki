@@ -38,6 +38,7 @@ Communication speed is 2400 baud.
 
 ### Initiation complete
 `#Hmmm...`
+
 Initiation is completed up to one second.
 
 ### SpaceDos Data Payload
