@@ -29,7 +29,7 @@ uptime | 4 B | Hex | Time from power on
 noise channel | 2 B | Hex | this channel containing noise
 0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
 ... | ... | ... |
-'>=9' MeV | 2 B | Hex | Over range particles
+'>=9' MeV | 2 B | Hex | Overrange particles
 DC offset | 2 B | Hex | Offset of ADC
 
 ### SpaceDos HouseKeeping
