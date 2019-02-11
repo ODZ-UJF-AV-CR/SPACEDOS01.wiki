@@ -55,6 +55,8 @@ noise channel | 2 B | Hex | this channel containing noise
 '>=9' MeV | 2 B | Hex | Overrange particles
 DC offset | 2 B | Hex | Offset of ADC
 
+Minimal data payload (without timemark) is 18 B per 15 s => 103680 B per day
+
 ### SpaceDos HouseKeeping message
 `$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
 
