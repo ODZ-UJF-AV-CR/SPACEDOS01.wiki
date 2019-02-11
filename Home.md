@@ -30,14 +30,15 @@ $HKSD,0,14,36049,256,0,3363,26123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 $DPSD,0000001e,67f7,0000,0001,0000,0000,0000,0000,0000,0000,0102
 $HKSD,1,30,35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 ```
-$DPSD a $HKSD messages SPACEDOS sends each cca 15 seconds.
+SPACEDOS sends $DPSD a $HKSD messages each cca 15 seconds.
+Communication speed is 2400 baud.
 
 ### Power On
 `#Cvak…`
 
 ### Initiation complete
 `#Hmmm...`
-Initiation si completed up to one second.
+Initiation is completed up to one second.
 
 ### SpaceDos Data Payload
 `$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset`
