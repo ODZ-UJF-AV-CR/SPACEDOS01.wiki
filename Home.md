@@ -16,15 +16,14 @@
 `$HKSD,1,30,35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,`
 
 
-Power On
-#Cvak…
+### Power On
+`#Cvak…`
 
-Initiation complete
-#Hmmm...
+### Initiation complete
+`#Hmmm...`
 
-SpaceDos Data Payload
-$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset
+### SpaceDos Data Payload
+`$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset`
 
-SpaceDos HouseKeeping
-$HKSD, measurement No. , uptime, filter suppressions, 1-st channel, 
-35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+### SpaceDos HouseKeeping
+`$HKSD, measurement No. , uptime, filter suppressions, position of the 1-st channel, 1-st ch., 2-nd ch., 3-rd ch.,...` 
