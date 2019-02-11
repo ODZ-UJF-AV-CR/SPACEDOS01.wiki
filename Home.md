@@ -4,6 +4,10 @@
 
 [Large view](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SPACEDOS01/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
 
+## Electrical interface
+Signal | Pin | Description
+
+
 ## Communication protocol
 ### Sample of output data
 ```
