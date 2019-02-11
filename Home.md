@@ -26,8 +26,9 @@ Value | Langth | Note
 --- | --- | ---
 uptime | 4 B | Time from power on
 noise channel | 2 B | thic channel containing noise
-0.1 MeV | 2 B | first channel with data
+0.1 MeV | 2 B | number of particles with absorbed energy above 0.1 MeV
 ... | ... |
+>=9 MeV | 2 B | Over range particles
 DC offset | 2 B | Offset of ADC
 
 ### SpaceDos HouseKeeping
