@@ -42,7 +42,7 @@ Communication speed is 2400 baud.
 Initiation is completed up to one second.
 
 ### SpaceDos Data Payload message
-`$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset`
+`$DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
 
 Value | Length | Type |Note
 --- | --- | --- | ---
@@ -55,7 +55,7 @@ noise channel | 2 B | Hex | this channel containing noise
 DC offset | 2 B | Hex | Offset of ADC
 
 ### SpaceDos HouseKeeping message
-`$HKSD, measurement No. , uptime, filter suppressions, position of the 1-st channel, 1-st ch., 2-nd ch., 3-rd ch.,...` 
+`$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
 
 Value | Range | type |Note
 --- | --- | --- | ---
