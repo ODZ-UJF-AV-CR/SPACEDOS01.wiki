@@ -14,6 +14,7 @@ PC7 |  Universal IO pin
 PC3 |  Universal IO pin
 RX0 |  RS232 Receive (3.3 V)
 TX0 |  RS232 Transmit (3.3 V)
+RST# | Reset (trough capacitor)
 GND |  Ground
 3V3 |  Power supply +3.3 V
 5V  |  Internaly connected to +3.3 V
