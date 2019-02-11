@@ -3,6 +3,7 @@
 ![Physical dimensions](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
 
 ## Communication protocol
+### Sample of output data
 ```
 #Cvak...
 #Hmmm...
