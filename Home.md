@@ -41,7 +41,7 @@ $HKSD | fix | Char | Header
 measurement No. | 0..65535 | Dec |
 uptime | 0..4294967295 | Dec |
 filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
-position of the 1-st channel | 240..265 | Dec |
+position of the 1-st channel | 0..511 | Dec |
 1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
 2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
 ... | ... |
