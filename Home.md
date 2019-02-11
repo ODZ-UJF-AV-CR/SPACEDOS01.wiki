@@ -22,5 +22,13 @@ $HKSD,1,30,35924,256,0,2995,26615,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 ### SpaceDos Data Payload
 `$DPSD, uptime, noise channel, 0.1 MeV, 0.14 MeV, 0.21 MeV, 0.33 MeV, 0.66 MeV, 1.68 MeV, 4.72 MeV, >=9 MeV, DC offset`
 
+Value | Langth | Note
+--- | --- | ---
+uptime | 4 B | Time from power on
+noise channel | 2 B | thic channel containing noise
+0.1 MeV | 2 B | first channel with data
+... | ... |
+DC offset | 2 B | Offset of ADC
+
 ### SpaceDos HouseKeeping
 `$HKSD, measurement No. , uptime, filter suppressions, position of the 1-st channel, 1-st ch., 2-nd ch., 3-rd ch.,...` 
