@@ -43,7 +43,8 @@ Communication speed is 2400 baud.
 Initiation is completed up to one second.
 
 ### SpaceDos Data Payload message
-`$DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
+`
+$DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
 
 Value | Length | Type |Note
 --- | --- | --- | ---
