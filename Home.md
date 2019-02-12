@@ -18,7 +18,7 @@ GND |  Ground
 3V3 |  Power supply +3.3 V
 5V  |  Internally connected to +3.3 V
 
-
+Power consumption: 2.6 mA from 3.3 V
 
 ## Communication protocol
 ### Sample of output data
