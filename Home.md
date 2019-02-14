@@ -6,6 +6,7 @@
 
 ## Energetic range and Climatic endurance
 from 200 keV to 9 MeV
+
 from -50 ℃ to +50 ℃ within wrror +50 keV
 
 ## Electrical interface
