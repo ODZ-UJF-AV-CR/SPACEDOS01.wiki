@@ -11,7 +11,7 @@ Energy Resolution: < 50 keV
  
 Temperature Stability: from -50 ℃ to +50 ℃ within error +50 keV
 
-Used Sensor: HAMAMATSU S11773-02 (PIN diode 5 x 5 x 0.5 mm^3)
+Used Sensor: HAMAMATSU S11773-02 (PIN diode 5 x 5 x 0.5 mm<sup>3</sup>)
 
 ## Electrical interface
 <img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png" width="300">
