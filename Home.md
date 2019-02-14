@@ -7,7 +7,7 @@
 ## Energetic range and Climatic endurance
 from 200 keV to 9 MeV
 
-from -50 ℃ to +50 ℃ within wrror +50 keV
+from -50 ℃ to +50 ℃ within error +50 keV
 
 ## Electrical interface
 <img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png" width="300">
