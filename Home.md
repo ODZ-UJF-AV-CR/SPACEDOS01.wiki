@@ -5,9 +5,11 @@
 [Large view](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SPACEDOS01/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
 
 ## Energetic range and Climatic endurance
-from 200 keV to 9 MeV
+Dissipated Energy from 200 keV to 9 MeV
 
-from -50 ℃ to +50 ℃ within error +50 keV
+Energy Resolution < 50 keV
+ 
+Temperature Stability from -50 ℃ to +50 ℃ within error +50 keV
 
 ## Electrical interface
 <img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png" width="300">
