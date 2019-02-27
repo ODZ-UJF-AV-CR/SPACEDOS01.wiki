@@ -39,13 +39,14 @@ $HKSD,244,3848,32778,254,0,0,32709,47,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 $BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000
 $ADSD,000000de,00000003,00000000,0000011d,00000000,00000000
 ```
-SPACEDOS sends $DPSD a $HKSD messages each cca 15 seconds.
+SPACEDOS sends $DPSD, $HKSD and $BESD messages each cca 15 seconds.
+$ADSD message is sended ones per one day.
 
 Communication speed is 2400 baud.
 
 ### Power On
 
-This information just say hello after power on.
+This information just says hello after power on.
 
 `#Cvak…`
 
@@ -77,7 +78,7 @@ DC offset | 2 B | Hex | Offset of ADC
 Minimal data payload (without timemark) is 18 B per 15 s => 103680 B per day
 
 ### HKSD - SpaceDos HouseKeeping message
-There is a packet with housekeeping information. Transmission of this packet is done beside other experiments hosekeeping data. Total length of this packet should be shorten. 
+There is a packet with housekeeping information. Transmission of this packet is done besides other experiments hosekeeping data. Total length of this packet should be shorten. 
 
 `$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
 
@@ -94,7 +95,7 @@ position of the 1-st channel | 0..511 | Dec |
 50-th ch. | 0..65535 |  Dec |Number of events in 50-th ch.
 
 ### BESD - SpaceDos BEacon message
-This message contain cumulative data for beacon transmission.
+This message contains cumulative data for beacon transmission.
 
 `$BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000`
 
@@ -108,7 +109,7 @@ counter | 2 B | Hex | Nomber of the beacon message
 '>=9' MeV | 2 B | Hex | Overrange particles
 
 ### ADSD - SpaceDos Almanac Data message
-This message contain two days old data for the beacon transmission.
+This message contains two days old data for the beacon transmission purposes.
 
 `$ADSD,000000de,00000003,00000000,0000011d,00000000,00000000`
 
