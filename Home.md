@@ -44,14 +44,23 @@ SPACEDOS sends $DPSD a $HKSD messages each cca 15 seconds.
 Communication speed is 2400 baud.
 
 ### Power On
+
+This information just say hello after power on.
+
 `#Cvak…`
 
 ### Initiation complete
+
+Initiation of the SPACEDOS HW is done.
+
 `#Hmmm...`
 
 Initiation is completed up to one second.
 
 ### DPSD - SpaceDos Data Payload message
+
+This messages should be stored for long period and transmited to the ground as a batch.
+
 `
 $DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
 
@@ -86,9 +95,29 @@ position of the 1-st channel | 0..511 | Dec |
 ### BESD - SpaceDos BEacon message
 This message contain cumulative data for beacon transmission.
 
-$BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000
+`$BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000`
+
+Value | Length | Type |Note
+--- | --- | --- | ---
+$BESD | 5 B | Char | Header
+counter | 2 B | Hex | Nomber of the beacon message
+0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
+0.14 MeV | 2 B | Hex | number of particles with absorbed energy above 0.14 MeV
+... | ... | ... |
+'>=9' MeV | 2 B | Hex | Overrange particles
 
 ### ADSD - SpaceDos Almanac Data message
-This message contain two days old data for beacon transmission.
+This message contain two days old data for the beacon transmission.
 
-$ADSD,000000de,00000003,00000000,0000011d,00000000,00000000
+`$ADSD,000000de,00000003,00000000,0000011d,00000000,00000000`
+
+Value | Length | Type |Note
+--- | --- | --- | ---
+$ADSD | 5 B | Char | Header
+0.1 MeV | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV one day before
+0.14 MeV | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV one day before
+0.66 MeV | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV one day before
+0.1 MeV | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
+0.14 MeV | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
+0.66 MeV | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
+
