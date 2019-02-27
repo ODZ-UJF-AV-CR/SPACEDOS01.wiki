@@ -91,6 +91,7 @@ position of the 1-st channel | 0..511 | Dec |
 1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
 2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
 ... | ... |
+50-th ch. | 0..65535 |  Dec |Number of events in 50-th ch.
 
 ### BESD - SpaceDos BEacon message
 This message contain cumulative data for beacon transmission.
