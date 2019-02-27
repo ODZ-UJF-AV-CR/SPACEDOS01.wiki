@@ -96,7 +96,7 @@ position of the 1-st channel | 0..511 | Dec |
 
 ### BESD - SpaceDos BEacon message
 
-`$BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000`
+`$BESD,<counter>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>`
 
 This message contains cumulative data for beacon transmission.
 
@@ -111,17 +111,17 @@ counter | 2 B | Hex | Number of the beacon message
 
 ### ADSD - SpaceDos Almanac Data message
 
-`$ADSD,000000de,00000003,00000000,0000011d,00000000,00000000`
+`$ADSD, <0.1 MeV 1 day old>, <0.14 MeV one day old>, <0.66 MeV one day old>, <0.1 MeV two days old>, <0.14 MeV two days old>, <0.66 MeV two days old>`
 
 This message contains two days old data for the beacon transmission purposes.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
 $ADSD | 5 B | Char | Header
-0.1 MeV | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV one day before
-0.14 MeV | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV one day before
-0.66 MeV | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV one day before
-0.1 MeV | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
-0.14 MeV | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
-0.66 MeV | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
+0.1 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV one day before
+0.14 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV one day before
+0.66 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV one day before
+0.1 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
+0.14 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
+0.66 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
 
