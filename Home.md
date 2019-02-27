@@ -55,7 +55,7 @@ This information just says hello after power on.
 `#Hmmm...`
 
 Initiation of the SPACEDOS HW is done.
-Initiation is completed up to one second.
+Initiation is completed up to one second after power on.
 
 ### DPSD - SpaceDos Data Payload message
 
