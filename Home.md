@@ -46,21 +46,18 @@ Communication speed is 2400 baud.
 
 ### Power On
 
-This information just says hello after power on.
-
 `#Cvak…`
+
+This information just says hello after power on.
 
 ### Initiation complete
 
-Initiation of the SPACEDOS HW is done.
-
 `#Hmmm...`
 
+Initiation of the SPACEDOS HW is done.
 Initiation is completed up to one second.
 
 ### DPSD - SpaceDos Data Payload message
-
-This messages should be stored for long period and transmited to the ground as a batch.
 
 `
 $DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
@@ -75,12 +72,15 @@ noise channel | 2 B | Hex | this channel containing noise
 '>=9' MeV | 2 B | Hex | Overrange particles
 DC offset | 2 B | Hex | Offset of ADC
 
+This messages should be stored for long period and transmited to the ground as a batch.
+
 Minimal data payload (without timemark) is 18 B per 15 s => 103680 B per day
 
 ### HKSD - SpaceDos HouseKeeping message
-There is a packet with housekeeping information. Transmission of this packet is done besides other experiments hosekeeping data. Total length of this packet should be shorten. 
 
 `$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
+
+There is a packet with housekeeping information. Transmission of this packet is done besides other experiments hosekeeping data. Total length of this packet should be shorten. 
 
 Value | Range | type |Note
 --- | --- | --- | ---
@@ -95,23 +95,25 @@ position of the 1-st channel | 0..511 | Dec |
 50-th ch. | 0..65535 |  Dec |Number of events in 50-th ch.
 
 ### BESD - SpaceDos BEacon message
-This message contains cumulative data for beacon transmission.
 
 `$BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000`
+
+This message contains cumulative data for beacon transmission.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
 $BESD | 5 B | Char | Header
-counter | 2 B | Hex | Nomber of the beacon message
+counter | 2 B | Hex | Number of the beacon message
 0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
 0.14 MeV | 2 B | Hex | number of particles with absorbed energy above 0.14 MeV
 ... | ... | ... |
 '>=9' MeV | 2 B | Hex | Overrange particles
 
 ### ADSD - SpaceDos Almanac Data message
-This message contains two days old data for the beacon transmission purposes.
 
 `$ADSD,000000de,00000003,00000000,0000011d,00000000,00000000`
+
+This message contains two days old data for the beacon transmission purposes.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
