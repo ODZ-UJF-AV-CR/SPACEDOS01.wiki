@@ -121,7 +121,7 @@ $ADSD | 5 B | Char | Header
 0.1 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV one day before
 0.14 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV one day before
 0.66 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV one day before
-0.1 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
-0.14 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
-0.66 MeV two das old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
+0.1 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
+0.14 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
+0.66 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
 
