@@ -25,7 +25,6 @@ TX0 |  RS232 Transmit (3.3 V)
 RST# | Reset (trough capacitor)
 GND |  Ground
 3V3 |  Power supply +3.3 V
-5V  |  Internally connected to +3.3 V
 
 Power consumption: 2.6 mA from 3.3 V
 
