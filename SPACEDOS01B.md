@@ -45,13 +45,13 @@ Communication speed is 2400 baud.
 
 ### Power On
 
-`#Cvak…`
+`#POSD,`
 
 This information just says hello after power on.
 
 ### Initiation complete
 
-`#Hmmm...`
+`#ICSD`
 
 Initiation of the SPACEDOS HW is done.
 Initiation is completed up to one second after power on.
