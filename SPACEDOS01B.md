@@ -18,8 +18,8 @@ Used Sensor: HAMAMATSU S11773-02 (PIN diode 5 x 5 x 0.5 mm<sup>3</sup>)
 
 Signal | Description
 --- | ---
-PC7 |  Universal IO pin
-PC3 |  Universal IO pin
+PD2 |  Universal Input pin
+PD3 |  Universal Output pin
 RX0 |  RS232 Receive (3.3 V)
 TX0 |  RS232 Transmit (3.3 V)
 RST# | Reset (trough capacitor)
