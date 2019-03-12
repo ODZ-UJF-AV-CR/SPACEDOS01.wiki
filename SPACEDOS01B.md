@@ -65,12 +65,12 @@ $DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>,
 Value | Length | Type |Note
 --- | --- | --- | ---
 $DPSD | 5 B | Char | Header
-uptime | 4 B | Hex | Time from power on
-noise channel | 2 B | Hex | this channel containing noise
-0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
+uptime | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Time from power on
+noise channel | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | this channel containing noise
+0.1 MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.1 MeV
 ... | ... | ... |
-'>=9' MeV | 2 B | Hex | Overrange particles
-DC offset | 2 B | Hex | Offset of ADC
+'>=9' MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Overrange particles
+DC offset | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Offset of ADC
 
 This messages should be stored for long period and transmited to the ground as a batch.
 
