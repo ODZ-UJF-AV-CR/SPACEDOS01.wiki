@@ -64,7 +64,7 @@ $DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>,
 
 Value | Length | Type |Note
 --- | --- | --- | ---
-$DPSD | 5 B | Char | Header
+$DPSD | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
 uptime | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Time from power on
 noise channel | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | this channel containing noise
 0.1 MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.1 MeV
@@ -84,15 +84,15 @@ There is a packet with housekeeping information. Transmission of this packet is 
 
 Value | Range | type |Note
 --- | --- | --- | ---
-$HKSD | fix | Char | Header
-measurement No. | 0..65535 | Hex |
-uptime | 0..4294967295 | Hex |
-filter suppressions | 0..65535 | Hex | Number of ussage of digital filter for double peak suppression
-position of the 1-st channel | 0..511 | Hex |
-1-st ch. | 0..65535 | Hex | Number of events in 1-st ch.
-2-nd ch. | 0..65535 |  Hex |Number of events in 2-nd ch.
+$HKSD | fix | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+measurement No. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+uptime | 0..4294967295 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+filter suppressions | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of ussage of digital filter for double peak suppression
+position of the 1-st channel | 0..511 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+1-st ch. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of events in 1-st ch.
+2-nd ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 2-nd ch.
 ... | ... |
-50-th ch. | 0..65535 |  Hex |Number of events in 50-th ch.
+50-th ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 50-th ch.
 
 ### BESD - SpaceDos BEacon message
 
@@ -102,12 +102,12 @@ This message contains cumulative data for beacon transmission.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
-$BESD | 5 B | Char | Header
-counter | 2 B | Hex | Number of the beacon message
-0.1 MeV | 2 B | Hex | number of particles with absorbed energy above 0.1 MeV
-0.14 MeV | 2 B | Hex | number of particles with absorbed energy above 0.14 MeV
+$BESD | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+counter | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of the beacon message
+0.1 MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.1 MeV
+0.14 MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.14 MeV
 ... | ... | ... |
-'>=9' MeV | 2 B | Hex | Overrange particles
+'>=9' MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Overrange particles
 
 ### ADSD - SpaceDos Almanac Data message
 
@@ -117,11 +117,11 @@ This message contains two days old data for the beacon transmission purposes.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
-$ADSD | 5 B | Char | Header
-0.1 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV one day before
-0.14 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV one day before
-0.66 MeV one day old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV one day before
-0.1 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.1 MeV two days before
-0.14 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.14 MeV two days before
-0.66 MeV two days old | 4 B | Hex | number of particles with absorbed energy above 0.66 MeV two days before
+$ADSD | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+0.1 MeV one day old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.1 MeV one day before
+0.14 MeV one day old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.14 MeV one day before
+0.66 MeV one day old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.66 MeV one day before
+0.1 MeV two days old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.1 MeV two days before
+0.14 MeV two days old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.14 MeV two days before
+0.66 MeV two days old | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | number of particles with absorbed energy above 0.66 MeV two days before
 
