@@ -46,7 +46,7 @@ Communication speed is 2400 baud.
 
 ### Power On
 
-`#POSD,<git hash>`
+`#POSD, <git hash>`
 
 This information just says hello after power on.
 
