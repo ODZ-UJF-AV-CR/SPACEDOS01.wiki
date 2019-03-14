@@ -50,6 +50,11 @@ Communication speed is 2400 baud.
 
 `#POSD, <git hash>`
 
+Value | Length | Type |Note
+--- | --- | --- | ---
+$POSD | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+uptime | 20 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Git hash tag from source file
+
 This information just says hello after power on.
 
 ### Initiation complete
