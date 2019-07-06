@@ -1,5 +1,5 @@
 # SPACEDOS
 
-[SPACEDOS01A](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/SPACEDOS01A)
+[SPACEDOS01A - Engineering Model](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/SPACEDOS01A)
 
-[SPACEDOS01B](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/SPACEDOS01B)
+[SPACEDOS01B - Flight Model](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/SPACEDOS01B)
