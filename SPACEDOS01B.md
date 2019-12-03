@@ -47,6 +47,7 @@ $ADSD message is sended ones per one day.
 Communication speed is 2400 baud.
 
 ### Power On
+_It transmits just after power on._
 
 `#POSD, <git hash>`
 
@@ -58,6 +59,7 @@ git hash | 20 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | 
 This information just says hello after power on.
 
 ### Initiation complete
+_It transmits ones after initialisation after power on._
 
 `#ICSD`
 
@@ -65,6 +67,7 @@ Initiation of the SPACEDOS HW is done.
 Initiation is completed up to one second after power on.
 
 ### DPSD - SpaceDos Data Payload message
+_It transmits every 15 seconds._
 
 `
 $DPSD, <uptime>, <noise channel>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>, <DC offset>`
@@ -84,6 +87,7 @@ This messages should be stored for long period and transmited to the ground as a
 Minimal data payload (without timemark) is 18 B per 15 s => 103680 B per day
 
 ### HKSD - SpaceDos HouseKeeping message
+_It transmits every 15 seconds._
 
 `$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
 
@@ -102,6 +106,7 @@ position of the 1-st channel | 0..511 | [Hex](https://github.com/ODZ-UJF-AV-CR/S
 50-th ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 50-th ch.
 
 ### BESD - SpaceDos BEacon message
+_It transmits every 15 seconds. Values are zeroed after sending ADSD message._
 
 `$BESD,<counter>, <0.1 MeV>, <0.14 MeV>, <0.21 MeV>, <0.33 MeV>, <0.66 MeV>, <1.68 MeV>, <4.72 MeV>, <'>=9 MeV'>`
 
@@ -117,6 +122,7 @@ counter | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Nu
 '>=9' MeV | 2 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Overrange particles
 
 ### ADSD - SpaceDos Almanac Data message
+_It transmits after 5760 beacon messages. (cca every one day)_
 
 `$ADSD, <0.1 MeV 1 day old>, <0.14 MeV one day old>, <0.66 MeV one day old>, <0.1 MeV two days old>, <0.14 MeV two days old>, <0.66 MeV two days old>`
 
