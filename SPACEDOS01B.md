@@ -5,7 +5,7 @@
 [Large view](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01B/doc/src/SPACEDOS01B_PCB01A.png)
 
 ## Energetic range and Climatic endurance
-Dissipated Energy range: from 200 keV to 9 MeV
+Dissipated Energy range: from 100 keV to 9 MeV (divided into 8 logarithmic channels)
 
 Energy Resolution: < 50 keV
  
