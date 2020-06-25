@@ -17,8 +17,6 @@ Used Sensor: HAMAMATSU S11773-02 (PIN diode 5 x 5 x 0.5 mm<sup>3</sup>)
 
 Weight: 33 g
 
-Dimensions: 
-
 ## Electrical interface
 <img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01B/doc/src/header_B.png" width="400">
 
