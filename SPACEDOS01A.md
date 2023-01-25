@@ -1,8 +1,8 @@
 # SPACEDOS
 ## Physical dimensions
-![Physical dimensions](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
+![Physical dimensions](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/img/SPACEDOS01A_PCB01A.png)
 
-[Large view](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SPACEDOS01/SPACEDOS01A/doc/src/SPACEDOS01A_PCB01A.png)
+[Large view](https://raw.githubusercontent.com/ODZ-UJF-AV-CR/SPACEDOS01/SPACEDOS01A/doc/img/SPACEDOS01A_PCB01A.png)
 
 ## Energetic range and Climatic endurance
 Dissipated Energy range: from 200 keV to 9 MeV
@@ -14,7 +14,7 @@ Temperature Stability: from -50 ℃ to +50 ℃ within error +50 keV
 Used Sensor: HAMAMATSU S11773-02 (PIN diode 5 x 5 x 0.5 mm<sup>3</sup>)
 
 ## Electrical interface
-<img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/src/header.png" width="300">
+<img src="https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/blob/SPACEDOS01A/doc/img/header.png" width="300">
 
 Signal | Description
 --- | ---
@@ -39,8 +39,8 @@ $HKSD,244,3848,32778,254,0,0,32709,47,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 $BESD,0004,0000010e,00000000,00000000,00000001,00000000,00000000,00000000,00000000
 $ADSD,000000de,00000003,00000000,0000011d,00000000,00000000
 ```
-SPACEDOS sends $DPSD, $HKSD and $BESD messages each cca 15 seconds.
-$ADSD message is sended ones per one day.
+SPACEDOS sends $DPSD, $HKSD, and $BESD messages each approximately 15 seconds.
+$ADSD message is sent once per day.
 
 Communication speed is 2400 baud.
 
@@ -55,7 +55,7 @@ This information just says hello after power on.
 `#Hmmm...`
 
 Initiation of the SPACEDOS HW is done.
-Initiation is completed up to one second after power on.
+Initiation is completed up to one second after power is on.
 
 ### DPSD - SpaceDos Data Payload message
 
@@ -72,25 +72,25 @@ noise channel | 2 B | Hex | this channel containing noise
 '>=9' MeV | 2 B | Hex | Overrange particles
 DC offset | 2 B | Hex | Offset of ADC
 
-This messages should be stored for long period and transmited to the ground as a batch.
+These messages should be stored for long period and transmitted to the ground as a batch.
 
-Minimal data payload (without timemark) is 18 B per 15 s => 103680 B per day
+Minimal data payload (without time mark) is 18 B per 15 s => 103680 B per day
 
 ### HKSD - SpaceDos HouseKeeping message
 
 `$HKSD, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
 
-There is a packet with housekeeping information. Transmission of this packet is done besides other experiments hosekeeping data. Total length of this packet should be shorten. 
+There is a packet with housekeeping information. Transmission of this packet is done besides other experiments' housekeeping data. The total length of this packet should be shortened. 
 
 Value | Range | type |Note
 --- | --- | --- | ---
 $HKSD | fix | Char | Header
 measurement No. | 0..65535 | Dec |
 uptime | 0..4294967295 | Dec |
-filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
+filter suppressions | 0..65535 | Dec | Number of used digital filters for double peak suppression
 position of the 1-st channel | 0..511 | Dec |
-1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
-2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
+1-st ch. | 0..65535 | Dec | Number of events in 1st ch.
+2-nd ch. | 0..65535 |  Dec |Number of events in 2nd ch.
 ... | ... |
 50-th ch. | 0..65535 |  Dec |Number of events in 50-th ch.
 
@@ -113,7 +113,7 @@ counter | 2 B | Hex | Number of the beacon message
 
 `$ADSD, <0.1 MeV 1 day old>, <0.14 MeV one day old>, <0.66 MeV one day old>, <0.1 MeV two days old>, <0.14 MeV two days old>, <0.66 MeV two days old>`
 
-This message contains two days old data for the beacon transmission purposes.
+This message contains two days old data for beacon transmission purposes.
 
 Value | Length | Type |Note
 --- | --- | --- | ---
